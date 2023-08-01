@@ -34,7 +34,7 @@ You can see some examples at [Google Colab](https://colab.research.google.com/dr
 
 ## Can I use a different transformer model from HuggingFace?
 
-Yes, see the relevant question in the examples linked above.
+Yes, see the relevant section in the examples linked above.
 
 # Research Questions
 
