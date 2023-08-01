@@ -6,20 +6,20 @@ LMRank currently supports 14 languages in total, as listed in the table below:
 
 | Language | Code |
 |----------|------|
-| English  |  en  |
-| Greek    |  el  |
-| Danish   |  da  |
-| Catalan  |  ca  |
-| Dutch    |  nl  |
-| Finnish  |  fi  |
-| French   |  fr  |
-| German   |  de  |
-| Italian  |  it  |
-| Japanese |  ja  |
-| Norwegian <br>(Borkmal) |  nb  |
-| Portuguese| pt  |
-| Spanish  |  es  |
-| Swedish  |  sv  |
+| English 🇬🇧|  en  |
+| Greek 🇬🇷|  el  |
+| Danish 🇩🇰|  da  |
+| Catalan <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Catalonia.svg" width="15" height="10"> |  ca  |
+| Dutch 🇳🇱|  nl  |
+| Finnish 🇫🇮|  fi  |
+| French 🇫🇷|  fr  |
+| German 🇩🇪|  de  |
+| Italian 🇮🇹|  it  |
+| Japanese 🇯🇵|  ja  |
+| Norwegian 🇳🇴<br>(Borkmal) |  nb  |
+| Portuguese 🇵🇹| pt  |
+| Spanish 🇪🇸|  es  |
+| Swedish 🇸🇪|  sv  |
 
 ## Will other languages be supported in the future?
 
