@@ -26,6 +26,16 @@ LMRank currently supports 14 languages in total, as listed in the table below:
 LMRank uses the technique of dependency parsing to form candidate keyphrases, which utilizes spaCy's noun chunks.  
 When spaCy adds a small model (sm) with noun-chunk support for a language, support for it can be easily added.
 
+# Practical questions
+
+## Are there any examples that show me how to use LMRank?
+
+You can see some examples at [Google Colab](https://colab.research.google.com/drive/1rzjfnkKQ7EDdEFaLDhJspw7WdcKh9ipV?usp=sharing) or [GitHub](https://github.com/NC0DER/LMRank/blob/main/examples/LMRank.ipynb)
+
+## Can I use a different transformer model from HuggingFace?
+
+Yes, see the relevant question in the examples linked above.
+
 # Research Questions
 
 ## Where can I find the datasets used in the experiments of the publication?
